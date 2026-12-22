@@ -36,6 +36,16 @@ export function DownloadCv({ paper, className, openUp = false }: DownloadCvProps
     }
   }, [open])
 
+  // One format: a plain download button, no menu.
+  if (downloads.length === 1) {
+    const [{ url, fileName }] = downloads
+    return (
+      <a className={className} href={url} download={fileName}>
+        Download CV
+      </a>
+    )
+  }
+
   return (
     <div className="dl" ref={rootRef}>
       <button

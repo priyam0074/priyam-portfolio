@@ -7,13 +7,13 @@ const LETTER_REGIONS: readonly RegionCode[] = ['US', 'CA']
 
 const CV_BASE_NAME = 'Priyam_Vashishtha_CV'
 
-const CV_FORMATS = [
-  { label: 'PDF', ext: 'pdf' },
-  { label: 'DOC', ext: 'docx' },
-] as const
+/** Add `{ label: 'DOC', ext: 'docx' }` here (with matching files in `public/`) to bring the format menu back. */
+const CV_FORMATS = [{ label: 'PDF', ext: 'pdf' }] as const
+
+export type CvFormatLabel = 'PDF' | 'DOC'
 
 export type CvDownload = {
-  label: (typeof CV_FORMATS)[number]['label']
+  label: CvFormatLabel
   /** Paper-specific file served from `public/`. */
   url: string
   /** Name the visitor's browser saves it as: the same for A4 and Letter. */

@@ -7,8 +7,8 @@ export const PROFILE = {
   linkedinHandle: 'priyam-vashishtha',
   githubUrl: 'https://github.com/priyam0074',
   githubHandle: 'priyam0074',
-  avatar: '/img/priyam.jpg',
+  avatar: '/img/priyam-2026.jpg',
 } as const
 
 export const SITE_DESCRIPTION =
-  'Priyam Vashishtha, Lead Frontend Engineer. 10+ years of React, Next.js and TypeScript. Multi-tenant platforms, design systems, WebMCP. Open to new opportunities.'
+  'Priyam Vashishtha, Lead Frontend Engineer. 11+ years of React, Next.js and TypeScript. Multi-tenant platforms, design systems, WebMCP. Open to new opportunities.'

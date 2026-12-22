@@ -43,7 +43,7 @@ export function Hero({ openToLine, paper }: HeroProps) {
             I build the platform behind <RotatingWord />
           </Reveal>
           <Reveal as="p" className="lede mute" delay={2}>
-            Lead Frontend Engineer with 10+ years of React, Next.js and TypeScript. One shared core, many branded
+            Lead Frontend Engineer with 11+ years of React, Next.js and TypeScript. One shared core, many branded
             products, zero forked codebases, plus the design system and observability they run on.
           </Reveal>
           <Reveal className="cta" delay={3}>
