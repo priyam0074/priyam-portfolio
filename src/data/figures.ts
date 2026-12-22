@@ -6,7 +6,7 @@ export type Figure = {
 }
 
 export const FIGURES: readonly Figure[] = [
-  { value: 10, prefix: '', suffix: '+ yrs', label: 'production React, Next.js & TypeScript' },
+  { value: 11, prefix: '', suffix: '+ yrs', label: 'production React, Next.js & TypeScript' },
   { value: 0, prefix: '', suffix: ' forks', label: 'per new tenant brand' },
   { value: 35, prefix: '+', suffix: '%', label: 'organic SEO after SSR migration' },
   { value: 30, prefix: '~', suffix: '%', label: 'fewer frontend errors with APM + RUM' },
